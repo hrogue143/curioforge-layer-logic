@@ -1781,7 +1781,7 @@ async function checkTeacherPractice(){
  for(const k of ['draw-the-crown','game-tickets','shield-builder']){change('#setLibrary',k,['change']);click('#addSetProject')}
  find('#setItems').querySelectorAll('li')[2].querySelector('[data-set-action=up]').click()
  const code=find('#setShareCode').value,link=find('#setShareLink').value,hash=new URL(link).hash,keys=['draw-the-crown','shield-builder','game-tickets']
- assert(code.startsWith('AI1-')&&code.endsWith('Design lab – Block 2')&&link.startsWith('https://hrogue143.github.io/curioforge-mazelab/illustrator-layer-logic/'),'Teacher links or offline codes are malformed.')
+ assert(code.startsWith('AI1-')&&code.endsWith('Design lab – Block 2')&&link.startsWith('https://hrogue143.github.io/curioforge-layer-logic/illustrator-layer-logic/'),'Teacher links or offline codes are malformed.')
  click('#saveTeacherSet');assert(find('#savedTeacherSets').options.length===2,'The named teacher set was not saved.')
  click('#playTeacherSet');equalSequence(Array.from(find('#project').options,o=>o.value),keys,'Assignment order was not honored.')
  click('#check');click('#recap');assert(find('#results').children.length===3&&find('#scopeRecap').textContent.includes('Design lab')&&find('#recapDetails').textContent.startsWith('1 project checked'),'Recap included outside work or omitted the assignment identity.');click('#recapDialog [data-close]')

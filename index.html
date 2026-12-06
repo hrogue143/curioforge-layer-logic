@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202123">
+  <meta name="description" content="Choose a CurioForge Layer Logic edition to practice real Photoshop, Illustrator, or InDesign 2025 workflows.">
+  <title>Layer Logic · CurioForge</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, "Segoe UI", Arial, sans-serif; color: #f5f4f0; background: #202123; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; }
+    header { border-bottom: 1px solid #404144; background: #252628; }
+    .bar, main { width: min(1140px, calc(100% - 64px)); margin-inline: auto; }
+    .bar { display: flex; justify-content: space-between; align-items: center; min-height: 64px; gap: 16px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 700; letter-spacing: -0.03em; font-size: 20px; }
+    .mark { width: 28px; height: 30px; position: relative; }
+    .mark i { position: absolute; width: 20px; height: 14px; left: 4px; transform: rotate(-30deg) skewX(29deg) scale(.84); border: 2px solid #f2d49e; background: #252628; border-radius: 2px; }
+    .mark i:first-child { top: 13px; } .mark i:nth-child(2) { top: 8px; } .mark i:last-child { top: 3px; background: #f2d49e; }
+    .version { font-size: 13px; color: #c3c3c2; }
+    main { padding-block: clamp(42px, 7vh, 84px) 64px; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(49px, 7.2vw, 88px); font-weight: 690; line-height: 1; letter-spacing: -.065em; }
+    .intro { margin-top: 15px; color: #d2d3d2; font-size: clamp(17px, 1.8vw, 20px); line-height: 1.5; }
+    .editions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 36px; }
+    .card { --ink: #86d4ff; --mat: #263e50; --edge: #4d687c; --badge: #001e36;
+      display: flex; flex-direction: column; min-width: 0; border: 1px solid #4c4d4f; border-radius: 12px;
+      background: #2b2c2e; color: inherit; text-decoration: none; overflow: hidden; }
+    .ai { --ink: #ffc07d; --mat: #574333; --edge: #80664d; --badge: #330e00; }
+    .id { --ink: #ffa6c4; --mat: #503d4a; --edge: #765d70; --badge: #420e23; }
+    .card:hover, .card:focus-visible { border-color: var(--ink); background: #343537; }
+    .card:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+    .sample { height: clamp(188px, 19vw, 232px); position: relative; isolation: isolate; display: grid; place-items: center; overflow: hidden;
+      background-color: var(--mat); background-image: radial-gradient(var(--edge) .8px, transparent 1px); background-size: 10px 10px; border-bottom: 1px solid #454649; }
+    .print { display: block; position: relative; width: 69%; max-width: 223px; aspect-ratio: 640 / 440; transform: rotate(-4deg); }
+    .print::before, .print::after { content: ""; position: absolute; inset: 0; z-index: -1; background: #d1c7b0; box-shadow: 0 1px 3px #0004; }
+    .print::before { transform: translate(5px, 5px) rotate(2deg); } .print::after { transform: translate(9px, 9px) rotate(3deg); z-index: -2; background: #9b998d; }
+    .ai .print { transform: rotate(3deg); } .id .print { width: auto; height: 79%; aspect-ratio: 4 / 5; transform: rotate(-5deg); }
+    .print img { display: block; width: 100%; height: 100%; box-shadow: 0 2px 6px #0005; }
+    .symbol { position: absolute; left: 15px; bottom: 13px; display: grid; place-items: center; width: 36px; height: 36px;
+      color: var(--ink); background: var(--badge); border: 1px solid var(--edge); border-radius: 7px; font-size: 21px; font-weight: 700; letter-spacing: -.06em; line-height: 1; }
+    .details { display: block; padding: 19px 20px 22px; }
+    .title { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    h2 { font-size: 25px; letter-spacing: -.04em; line-height: 1.2; }
+    .arrow { font-family: Arial, sans-serif; font-size: 25px; font-weight: 400; line-height: 1; color: var(--ink); }
+    .details p { font-size: 15px; line-height: 1.5; color: #d3d3d3; margin-top: 9px; max-width: 32ch; }
+    .curriculum { margin-top: 23px; color: #bcbdbb; font-size: 14px; line-height: 1.6; }
+    @media (max-width: 850px) and (min-width: 701px) {
+      .bar, main { width: calc(100% - 36px); } .editions { gap: 12px; } .details { padding: 16px; } h2 { font-size: 22px; }
+    }
+    @media (max-width: 700px) {
+      .bar, main { width: min(100% - 36px, 480px); } .bar { min-height: 55px; } main { padding-top: 34px; }
+      .editions { grid-template-columns: 1fr; margin-top: 23px; gap: 14px; }
+      .card { flex-direction: row; align-items: stretch; } .sample { flex: 0 0 31%; height: auto; min-height: 118px; border: 0; border-right: 1px solid #454649; }
+      .details { flex: 1; min-width: 0; padding: 15px 14px; } h2 { font-size: 22px; } .details p { font-size: 14px; margin-top: 5px; }
+      .id .print { width: 58%; height: auto; } .symbol { width: 25px; height: 25px; font-size: 16px; bottom: 6px; left: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <span class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>CurioForge</span>
+      <span class="version">Adobe 2025 editions</span>
+    </div>
+  </header>
+  <main>
+    <h1>Layer Logic</h1>
+    <p class="intro">Choose an edition to open your practice workspace.</p>
+    <nav class="editions" aria-label="Layer Logic editions">
+      <a class="card ps" href="layer-logic/" aria-labelledby="photoshop">
+        <div class="sample" aria-hidden="true"><span class="print"><img src="previews/photoshop.webp" alt="" width="282" height="194"></span><span class="symbol">Ps</span></div>
+        <div class="details"><div class="title"><h2 id="photoshop">Photoshop</h2><span class="arrow" aria-hidden="true">→</span></div><p>Build composites with layers, masks, selections, and transforms.</p></div>
+      </a>
+      <a class="card ai" href="illustrator-layer-logic/" aria-labelledby="illustrator">
+        <div class="sample" aria-hidden="true"><span class="print"><img src="previews/illustrator.webp" alt="" width="640" height="440"></span><span class="symbol">Ai</span></div>
+        <div class="details"><div class="title"><h2 id="illustrator">Illustrator</h2><span class="arrow" aria-hidden="true">→</span></div><p>Edit vector paths, organize artwork, and export artboards.</p></div>
+      </a>
+      <a class="card id" href="indesign-layer-logic/" aria-labelledby="indesign">
+        <div class="sample" aria-hidden="true"><span class="print"><img src="previews/indesign.webp" alt="" width="480" height="600"></span><span class="symbol">Id</span></div>
+        <div class="details"><div class="title"><h2 id="indesign">InDesign</h2><span class="arrow" aria-hidden="true">→</span></div><p>Build publications with the Properties, Layers, and Pages panels.</p></div>
+      </a>
+    </nav>
+    <p class="curriculum">Each edition includes 100 projects across four learning paths, plus Mixed Review.</p>
+  </main>
+</body>
+</html>

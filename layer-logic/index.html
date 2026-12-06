@@ -4260,7 +4260,7 @@ $('playSet').onclick=()=>{
  $('practiceBuilder').close();changePractice(studentAssignmentFragment(set));
 };
 $('copySet').onclick=async()=>{
- const url=new URL(location.protocol==='file:'?'https://hrogue143.github.io/curioforge-mazelab/layer-logic/':location.href);
+ const url=new URL(location.protocol==='file:'?'https://hrogue143.github.io/curioforge-layer-logic/layer-logic/':location.href);
  url.search='';url.hash=studentAssignmentFragment(currentDraft());
  const link=$('setLinkText');link.value=url.href;
  try{

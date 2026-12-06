@@ -11925,7 +11925,7 @@ function decodeSet(input,name){
  return safeSet({name:name||m[4],keys,mode})
 }
 function setLink(set){
- const url=new URL('https://hrogue143.github.io/curioforge-mazelab/illustrator-layer-logic/')
+ const url=new URL('https://hrogue143.github.io/curioforge-layer-logic/illustrator-layer-logic/')
  url.hash=new URLSearchParams({set:set.code,title:set.name}).toString();return url.href
 }
 function activeScope(){return activeSet?activeSet.code:'general'}
